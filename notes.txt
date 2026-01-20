@@ -1,0 +1,22 @@
+https://www.digikey.com/en/products/detail/texas-instruments/INA199B2DCKR/3588710
+
+
+https://www.digikey.com/en/products/detail/microchip-technology/ATTINY402-SSNR/9554946
+
+
+
+## Connectors
+https://www.digikey.com/en/products/detail/molex/0039303038/2421214
+https://www.digikey.com/en/products/detail/phoenix-contact/1757475/260485
+
+
+## Relay
+https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G5LE-14-DC6/1815629
+
+https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G5LE-1-36-DC5/1815599
+
+
+## Relay Switching MOSFET
+https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3400/7560344
+- @5V r_ds < 20mOhm
+- with fly back diode
